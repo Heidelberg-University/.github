@@ -9,4 +9,4 @@ Work from my M.Sc. in Data and Computer Science at Heidelberg University (2022 t
 | [data-science-text-analysis-assignments](https://github.com/Heidelberg-University/data-science-text-analysis-assignments) | Information extraction, Elasticsearch, word embeddings and named entity recognition | Data Science for Text Analysis | Winter 2022/23 |
 | [visual-computing-seminar](https://github.com/Heidelberg-University/visual-computing-seminar) | Report and talk on interactive visualization for validating algorithmic decisions | Visual Computing Seminar | Winter 2022/23 |
 
-More about me and my current work: [portfolio](https://icon1cc-github-io.vercel.app) · [LinkedIn](https://www.linkedin.com/in/icon1c/)
+More about me and my current work: [portfolio](https://icon1cc.github.io/) · [LinkedIn](https://www.linkedin.com/in/icon1c/)
